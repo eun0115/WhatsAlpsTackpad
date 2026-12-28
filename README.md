@@ -1,4 +1,4 @@
-Reverse-engineered Alps Touchpad Drivers
+# Reverse-engineered Alps Touchpad Drivers
 
 Standalone cross-distro Linux configuration restoring native Windows-grade glide, light tap-to-click, two-finger scrolling, and palm rejection for the **Dell Inspiron 13z 5323** Alps PS/2 GlidePoint (`ALPS_PROTO_V5` Dolphin, `79×42 mm`).
 
